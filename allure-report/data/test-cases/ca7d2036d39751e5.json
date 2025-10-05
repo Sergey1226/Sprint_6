@@ -1,0 +1,458 @@
+{
+  "uid" : "ca7d2036d39751e5",
+  "name" : "Полный процесс заказа через кнопку в середине страницы - Иван Петров",
+  "fullName" : "tests.test_order_page.TestOrderPage#test_complete_order_flow_via_middle",
+  "historyId" : "cd6fddcd22478fca5ef991d9471627c6",
+  "time" : {
+    "start" : 1759701658955,
+    "stop" : 1759701664171,
+    "duration" : 5216
+  },
+  "description" : "\n        Полный процесс заказа от начала до конца через кнопку в середине страницы\n        с параметризацией для разных наборов данных\n        ",
+  "descriptionHtml" : "<pre><code>    Полный процесс заказа от начала до конца через кнопку в середине страницы\n    с параметризацией для разных наборов данных\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "browser",
+    "time" : {
+      "start" : 1759701654040,
+      "stop" : 1759701658954,
+      "duration" : 4914
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "order_page",
+    "time" : {
+      "start" : 1759701658954,
+      "stop" : 1759701658954,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "base_url",
+    "time" : {
+      "start" : 1759701658954,
+      "stop" : 1759701658954,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "description" : "\n        Полный процесс заказа от начала до конца через кнопку в середине страницы\n        с параметризацией для разных наборов данных\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "1. Открыть главную страницу",
+      "time" : {
+        "start" : 1759701658955,
+        "stop" : 1759701660485,
+        "duration" : 1530
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "2. Нажать кнопку 'Заказать' в середине страницы",
+      "time" : {
+        "start" : 1759701660485,
+        "stop" : 1759701660605,
+        "duration" : 120
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать на кнопку 'Заказать' в середине страницы",
+        "time" : {
+          "start" : 1759701660485,
+          "stop" : 1759701660605,
+          "duration" : 120
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "3-7. Заполнить первую часть формы заказа",
+      "time" : {
+        "start" : 1759701660605,
+        "stop" : 1759701662787,
+        "duration" : 2182
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Заполнить первую часть формы заказа",
+        "time" : {
+          "start" : 1759701660605,
+          "stop" : 1759701662787,
+          "duration" : 2182
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "first_name",
+          "value" : "'Иван'"
+        }, {
+          "name" : "last_name",
+          "value" : "'Петров'"
+        }, {
+          "name" : "address",
+          "value" : "'ул. Ленина, д. 1, кв. 10'"
+        }, {
+          "name" : "phone",
+          "value" : "'+79991234567'"
+        }, {
+          "name" : "metro_station",
+          "value" : "'Красносельская'"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "8. Нажать кнопку 'Далее'",
+      "time" : {
+        "start" : 1759701662787,
+        "stop" : 1759701662867,
+        "duration" : 80
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Далее'",
+        "time" : {
+          "start" : 1759701662787,
+          "stop" : 1759701662867,
+          "duration" : 80
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "9-11. Заполнить детали аренды",
+      "time" : {
+        "start" : 1759701662867,
+        "stop" : 1759701663839,
+        "duration" : 972
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Заполнить вторую часть формы заказа",
+        "time" : {
+          "start" : 1759701662867,
+          "stop" : 1759701663839,
+          "duration" : 972
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "rental_period",
+          "value" : "'сутки'"
+        }, {
+          "name" : "color",
+          "value" : "'black'"
+        }, {
+          "name" : "comment",
+          "value" : "'Позвонить за час до доставки'"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "12. Нажать кнопку 'Заказать' на второй странице",
+      "time" : {
+        "start" : 1759701663839,
+        "stop" : 1759701663921,
+        "duration" : 82
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Заказать' на второй странице",
+        "time" : {
+          "start" : 1759701663839,
+          "stop" : 1759701663921,
+          "duration" : 82
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "13. Подтвердить заказ",
+      "time" : {
+        "start" : 1759701663921,
+        "stop" : 1759701663998,
+        "duration" : 77
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Подтвердить заказ (нажать 'Да')",
+        "time" : {
+          "start" : 1759701663921,
+          "stop" : 1759701663998,
+          "duration" : 77
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "14. Проверить успешное оформление заказа",
+      "time" : {
+        "start" : 1759701663998,
+        "stop" : 1759701664013,
+        "duration" : 15
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Проверить успешное создание заказа",
+        "time" : {
+          "start" : 1759701663998,
+          "stop" : 1759701664013,
+          "duration" : 15
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "15. Нажать кнопку 'Посмотреть статус'",
+      "time" : {
+        "start" : 1759701664013,
+        "stop" : 1759701664091,
+        "duration" : 78
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Посмотреть статус'",
+        "time" : {
+          "start" : 1759701664013,
+          "stop" : 1759701664091,
+          "duration" : 78
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "16. Для первого набора: проверить логотип Самоката",
+      "time" : {
+        "start" : 1759701664091,
+        "stop" : 1759701664171,
+        "duration" : 80
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать на логотип Самоката",
+        "time" : {
+          "start" : 1759701664091,
+          "stop" : 1759701664169,
+          "duration" : 78
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Проверить переход на главную страницу Самоката",
+        "time" : {
+          "start" : 1759701664169,
+          "stop" : 1759701664171,
+          "duration" : 2
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 2
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 20
+  },
+  "afterStages" : [ {
+    "name" : "browser::0",
+    "time" : {
+      "start" : 1759701664173,
+      "stop" : 1759701666894,
+      "duration" : 2721
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Оформление заказа"
+  }, {
+    "name" : "suite",
+    "value" : "Тесты страницы заказа"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestOrderPage"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "14968-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_order_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "order_data",
+    "value" : "{'first_name': 'Иван', 'last_name': 'Петров', 'address': 'ул. Ленина, д. 1, кв. 10', 'metro_station': 'Красносельская', 'phone': '+79991234567', 'rental_period': 'сутки', 'color': 'black', 'comment': 'Позвонить за час до доставки'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "ca7d2036d39751e5.json",
+  "parameterValues" : [ "{'first_name': 'Иван', 'last_name': 'Петров', 'address': 'ул. Ленина, д. 1, кв. 10', 'metro_station': 'Красносельская', 'phone': '+79991234567', 'rental_period': 'сутки', 'color': 'black', 'comment': 'Позвонить за час до доставки'}" ]
+}

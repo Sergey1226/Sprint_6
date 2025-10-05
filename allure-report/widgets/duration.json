@@ -1,0 +1,121 @@
+[ {
+  "uid" : "7d1b5a2868010a83",
+  "name" : "Тест FAQ: Как рассчитывается время аренды?",
+  "time" : {
+    "start" : 1759701574690,
+    "stop" : 1759701576421,
+    "duration" : 1731
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ca7d2036d39751e5",
+  "name" : "Полный процесс заказа через кнопку в середине страницы - Иван Петров",
+  "time" : {
+    "start" : 1759701658955,
+    "stop" : 1759701664171,
+    "duration" : 5216
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "130d8c1fd42abad",
+  "name" : "Полный процесс заказа через кнопку в хедере - Мария Сидорова",
+  "time" : {
+    "start" : 1759701645023,
+    "stop" : 1759701651328,
+    "duration" : 6305
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "67781dd85c581575",
+  "name" : "Тест FAQ: Можно ли отменить заказ?",
+  "time" : {
+    "start" : 1759701613392,
+    "stop" : 1759701615160,
+    "duration" : 1768
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6fec88f92208d65a",
+  "name" : "Тест FAQ: Я жизу за МКАДом, привезёте?",
+  "time" : {
+    "start" : 1759701622755,
+    "stop" : 1759701624490,
+    "duration" : 1735
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eb666b4f8875db86",
+  "name" : "Тест FAQ: Сколько это стоит? И как оплатить?",
+  "time" : {
+    "start" : 1759701555126,
+    "stop" : 1759701557301,
+    "duration" : 2175
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "771939611ea23bbe",
+  "name" : "Тест FAQ: Можно ли продлить заказ или вернуть самокат раньше?",
+  "time" : {
+    "start" : 1759701593484,
+    "stop" : 1759701596061,
+    "duration" : 2577
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "89d0cef49b61aec1",
+  "name" : "Тест FAQ: Хочу сразу несколько самокатов! Так можно?",
+  "time" : {
+    "start" : 1759701565124,
+    "stop" : 1759701566959,
+    "duration" : 1835
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2b86a26dae065de5",
+  "name" : "Полный процесс заказа через кнопку в середине страницы - Мария Сидорова",
+  "time" : {
+    "start" : 1759701671854,
+    "stop" : 1759701677660,
+    "duration" : 5806
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f5a8a9e07b2752c4",
+  "name" : "Тест FAQ: Вы привозите зарядку вместе с самокатом?",
+  "time" : {
+    "start" : 1759701603683,
+    "stop" : 1759701605568,
+    "duration" : 1885
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e27869c182b96505",
+  "name" : "Полный процесс заказа через кнопку в хедере - Иван Петров",
+  "time" : {
+    "start" : 1759701632078,
+    "stop" : 1759701637383,
+    "duration" : 5305
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "44e58ba68a067242",
+  "name" : "Тест FAQ: Можно ли заказать самокат прямо на сегодня?",
+  "time" : {
+    "start" : 1759701584079,
+    "stop" : 1759701585760,
+    "duration" : 1681
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]
