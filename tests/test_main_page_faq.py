@@ -45,13 +45,11 @@ class TestMainPageFAQ:
     @pytest.mark.parametrize("question_locator,answer_locator,question_text", FAQ_QUESTIONS)
     @allure.title("Тест FAQ: {question_text}")
     def test_faq_question(self, main_page, question_locator, answer_locator, question_text):
-        """
-        Проверка, что при нажатии на вопрос FAQ открывается соответствующий текст
-        """
+
         with allure.step(f"Проверить вопрос: '{question_text}'"):
-            (main_page.open()
-               .scroll_to_faq_section()
-               .click_faq_question(question_locator))
-            
+            main_page.open()
+            main_page.scroll_to_faq_section()  # ✅ ДОБАВИТЬ ПРОКРУТКУ
+            main_page.click_faq_question(question_locator)
+        
             assert main_page.is_faq_answer_displayed(answer_locator), \
                 f"Ответ на вопрос '{question_text}' не отображается"
