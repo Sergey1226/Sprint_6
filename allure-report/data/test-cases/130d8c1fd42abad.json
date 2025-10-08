@@ -1,0 +1,497 @@
+{
+  "uid" : "130d8c1fd42abad",
+  "name" : "Полный процесс заказа через кнопку в хедере - Мария Сидорова",
+  "fullName" : "tests.test_order_page.TestOrderPage#test_complete_order_flow_via_header",
+  "historyId" : "4cbeb7a353df9d1c9824aebfde714ea5",
+  "time" : {
+    "start" : 1759701645023,
+    "stop" : 1759701651328,
+    "duration" : 6305
+  },
+  "description" : "\n        Полный процесс заказа от начала до конца через кнопку в хедере\n        с параметризацией для разных наборов данных\n        ",
+  "descriptionHtml" : "<pre><code>    Полный процесс заказа от начала до конца через кнопку в хедере\n    с параметризацией для разных наборов данных\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "browser",
+    "time" : {
+      "start" : 1759701640071,
+      "stop" : 1759701645022,
+      "duration" : 4951
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "order_page",
+    "time" : {
+      "start" : 1759701645023,
+      "stop" : 1759701645023,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "base_url",
+    "time" : {
+      "start" : 1759701645023,
+      "stop" : 1759701645023,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "description" : "\n        Полный процесс заказа от начала до конца через кнопку в хедере\n        с параметризацией для разных наборов данных\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "1. Открыть главную страницу",
+      "time" : {
+        "start" : 1759701645024,
+        "stop" : 1759701646556,
+        "duration" : 1532
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : false,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "2. Нажать кнопку 'Заказать' в хедере",
+      "time" : {
+        "start" : 1759701646556,
+        "stop" : 1759701646675,
+        "duration" : 119
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать на кнопку 'Заказать' в хедере",
+        "time" : {
+          "start" : 1759701646557,
+          "stop" : 1759701646675,
+          "duration" : 118
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "3-7. Заполнить первую часть формы заказа",
+      "time" : {
+        "start" : 1759701646675,
+        "stop" : 1759701648943,
+        "duration" : 2268
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Заполнить первую часть формы заказа",
+        "time" : {
+          "start" : 1759701646676,
+          "stop" : 1759701648943,
+          "duration" : 2267
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "first_name",
+          "value" : "'Мария'"
+        }, {
+          "name" : "last_name",
+          "value" : "'Сидорова'"
+        }, {
+          "name" : "address",
+          "value" : "'пр. Мира, д. 25, кв. 5'"
+        }, {
+          "name" : "phone",
+          "value" : "'+79997654321'"
+        }, {
+          "name" : "metro_station",
+          "value" : "'Бульвар Рокоссовского'"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "8. Нажать кнопку 'Далее'",
+      "time" : {
+        "start" : 1759701648943,
+        "stop" : 1759701649023,
+        "duration" : 80
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Далее'",
+        "time" : {
+          "start" : 1759701648943,
+          "stop" : 1759701649023,
+          "duration" : 80
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "9-11. Заполнить детали аренды",
+      "time" : {
+        "start" : 1759701649023,
+        "stop" : 1759701650013,
+        "duration" : 990
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Заполнить вторую часть формы заказа",
+        "time" : {
+          "start" : 1759701649023,
+          "stop" : 1759701650012,
+          "duration" : 989
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "rental_period",
+          "value" : "'двое суток'"
+        }, {
+          "name" : "color",
+          "value" : "'grey'"
+        }, {
+          "name" : "comment",
+          "value" : "'Оставить у двери, не звонить в звонок'"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "12. Нажать кнопку 'Заказать' на второй странице",
+      "time" : {
+        "start" : 1759701650013,
+        "stop" : 1759701650084,
+        "duration" : 71
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Заказать' на второй странице",
+        "time" : {
+          "start" : 1759701650013,
+          "stop" : 1759701650084,
+          "duration" : 71
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "13. Подтвердить заказ",
+      "time" : {
+        "start" : 1759701650084,
+        "stop" : 1759701650162,
+        "duration" : 78
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Подтвердить заказ (нажать 'Да')",
+        "time" : {
+          "start" : 1759701650084,
+          "stop" : 1759701650162,
+          "duration" : 78
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "14. Проверить успешное оформление заказа",
+      "time" : {
+        "start" : 1759701650162,
+        "stop" : 1759701650176,
+        "duration" : 14
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Проверить успешное создание заказа",
+        "time" : {
+          "start" : 1759701650162,
+          "stop" : 1759701650176,
+          "duration" : 14
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "15. Нажать кнопку 'Посмотреть статус'",
+      "time" : {
+        "start" : 1759701650176,
+        "stop" : 1759701650269,
+        "duration" : 93
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать кнопку 'Посмотреть статус'",
+        "time" : {
+          "start" : 1759701650176,
+          "stop" : 1759701650269,
+          "duration" : 93
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 1
+    }, {
+      "name" : "16. Для второго набора: проверить логотип Яндекса",
+      "time" : {
+        "start" : 1759701650269,
+        "stop" : 1759701651328,
+        "duration" : 1059
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Нажать на логотип Яндекса",
+        "time" : {
+          "start" : 1759701650271,
+          "stop" : 1759701650311,
+          "duration" : 40
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Дождаться открытия нового окна и переключиться на него",
+        "time" : {
+          "start" : 1759701650311,
+          "stop" : 1759701650316,
+          "duration" : 5
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "main_window",
+          "value" : "'3cf088d1-b471-4d97-99ea-b13512bd362c'"
+        }, {
+          "name" : "timeout",
+          "value" : "10"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Дождаться загрузки Дзен/Яндекса",
+        "time" : {
+          "start" : 1759701650316,
+          "stop" : 1759701651327,
+          "duration" : 1011
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ {
+          "name" : "timeout",
+          "value" : "10"
+        } ],
+        "hasContent" : true,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Проверить переход на Дзен",
+        "time" : {
+          "start" : 1759701651327,
+          "stop" : 1759701651328,
+          "duration" : 1
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "hasContent" : false,
+        "attachmentsCount" : 0,
+        "shouldDisplayMessage" : false,
+        "stepsCount" : 0
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "hasContent" : true,
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "stepsCount" : 4
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : true,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 22
+  },
+  "afterStages" : [ {
+    "name" : "browser::0",
+    "time" : {
+      "start" : 1759701651331,
+      "stop" : 1759701654037,
+      "duration" : 2706
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "Оформление заказа"
+  }, {
+    "name" : "suite",
+    "value" : "Тесты страницы заказа"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestOrderPage"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "14968-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_order_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "order_data",
+    "value" : "{'first_name': 'Мария', 'last_name': 'Сидорова', 'address': 'пр. Мира, д. 25, кв. 5', 'metro_station': 'Бульвар Рокоссовского', 'phone': '+79997654321', 'rental_period': 'двое суток', 'color': 'grey', 'comment': 'Оставить у двери, не звонить в звонок'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "130d8c1fd42abad.json",
+  "parameterValues" : [ "{'first_name': 'Мария', 'last_name': 'Сидорова', 'address': 'пр. Мира, д. 25, кв. 5', 'metro_station': 'Бульвар Рокоссовского', 'phone': '+79997654321', 'rental_period': 'двое суток', 'color': 'grey', 'comment': 'Оставить у двери, не звонить в звонок'}" ]
+}

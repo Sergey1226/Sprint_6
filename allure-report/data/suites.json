@@ -1,0 +1,169 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "tests",
+    "children" : [ {
+      "name" : "Главная страница",
+      "children" : [ {
+        "name" : "TestMainPageFAQ",
+        "children" : [ {
+          "name" : "Тест FAQ: Сколько это стоит? И как оплатить?",
+          "uid" : "eb666b4f8875db86",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701555126,
+            "stop" : 1759701557301,
+            "duration" : 2175
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-0']//p[text()='Сутки — 400 рублей. Оплата курьеру — наличными или картой.']\")", "('xpath', \"//div[@id='accordion__heading-0']\")", "'Сколько это стоит? И как оплатить?'" ]
+        }, {
+          "name" : "Тест FAQ: Хочу сразу несколько самокатов! Так можно?",
+          "uid" : "89d0cef49b61aec1",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701565124,
+            "stop" : 1759701566959,
+            "duration" : 1835
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-1']//p[text()='Пока что у нас так: один заказ — один самокат. Если хотите покататься с друзьями, можете просто сделать несколько заказов — один за другим.']\")", "('xpath', \"//div[@id='accordion__heading-1']\")", "'Хочу сразу несколько самокатов! Так можно?'" ]
+        }, {
+          "name" : "Тест FAQ: Как рассчитывается время аренды?",
+          "uid" : "7d1b5a2868010a83",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701574690,
+            "stop" : 1759701576421,
+            "duration" : 1731
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-2']//p[text()='Допустим, вы оформляете заказ на 8 мая. Мы привозим самокат 8 мая в течение дня. Отсчёт времени аренды начинается с момента, когда вы оплатите заказ курьеру. Если мы привезли самокат 8 мая в 20:30, суточная аренда закончится 9 мая в 20:30.']\")", "('xpath', \"//div[@id='accordion__heading-2']\")", "'Как рассчитывается время аренды?'" ]
+        }, {
+          "name" : "Тест FAQ: Можно ли заказать самокат прямо на сегодня?",
+          "uid" : "44e58ba68a067242",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701584079,
+            "stop" : 1759701585760,
+            "duration" : 1681
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-3']//p[text()='Только начиная с завтрашнего дня. Но скоро станем расторопнее.']\")", "('xpath', \"//div[@id='accordion__heading-3']\")", "'Можно ли заказать самокат прямо на сегодня?'" ]
+        }, {
+          "name" : "Тест FAQ: Можно ли продлить заказ или вернуть самокат раньше?",
+          "uid" : "771939611ea23bbe",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701593484,
+            "stop" : 1759701596061,
+            "duration" : 2577
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-4']//p[text()='Пока что нет! Но если что-то срочное — всегда можно позвонить в поддержку по красивому номеру 1010.']\")", "('xpath', \"//div[@id='accordion__heading-4']\")", "'Можно ли продлить заказ или вернуть самокат раньше?'" ]
+        }, {
+          "name" : "Тест FAQ: Вы привозите зарядку вместе с самокатом?",
+          "uid" : "f5a8a9e07b2752c4",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701603683,
+            "stop" : 1759701605568,
+            "duration" : 1885
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-5']//p[text()='Самокат приезжает к вам с полной зарядкой. Этого хватает на восемь суток — даже если будете кататься без передышек и во сне. Зарядка не понадобится.']\")", "('xpath', \"//div[@id='accordion__heading-5']\")", "'Вы привозите зарядку вместе с самокатом?'" ]
+        }, {
+          "name" : "Тест FAQ: Можно ли отменить заказ?",
+          "uid" : "67781dd85c581575",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701613392,
+            "stop" : 1759701615160,
+            "duration" : 1768
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-6']//p[text()='Да, пока самокат не привезли. Штрафа не будет, объяснительной записки тоже не попросим. Все же свои.']\")", "('xpath', \"//div[@id='accordion__heading-6']\")", "'Можно ли отменить заказ?'" ]
+        }, {
+          "name" : "Тест FAQ: Я жизу за МКАДом, привезёте?",
+          "uid" : "6fec88f92208d65a",
+          "parentUid" : "74915546df98ec3adf9c40e348cdaaa8",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701622755,
+            "stop" : 1759701624490,
+            "duration" : 1735
+          },
+          "flaky" : false,
+          "parameters" : [ "('xpath', \"//div[@id='accordion__panel-7']//p[text()='Да, обязательно. Всем самокатов! И Москве, и Московской области.']\")", "('xpath', \"//div[@id='accordion__heading-7']\")", "'Я жизу за МКАДом, привезёте?'" ]
+        } ],
+        "uid" : "74915546df98ec3adf9c40e348cdaaa8"
+      } ],
+      "uid" : "07f5ae2d4b8b786cb6711acb4aa38a27"
+    }, {
+      "name" : "Тесты страницы заказа",
+      "children" : [ {
+        "name" : "TestOrderPage",
+        "children" : [ {
+          "name" : "Полный процесс заказа через кнопку в хедере - Иван Петров",
+          "uid" : "e27869c182b96505",
+          "parentUid" : "c0cb02f902d1fc879e0e0964acf71f96",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701632078,
+            "stop" : 1759701637383,
+            "duration" : 5305
+          },
+          "flaky" : false,
+          "parameters" : [ "{'first_name': 'Иван', 'last_name': 'Петров', 'address': 'ул. Ленина, д. 1, кв. 10', 'metro_station': 'Красносельская', 'phone': '+79991234567', 'rental_period': 'сутки', 'color': 'black', 'comment': 'Позвонить за час до доставки'}" ]
+        }, {
+          "name" : "Полный процесс заказа через кнопку в хедере - Мария Сидорова",
+          "uid" : "130d8c1fd42abad",
+          "parentUid" : "c0cb02f902d1fc879e0e0964acf71f96",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701645023,
+            "stop" : 1759701651328,
+            "duration" : 6305
+          },
+          "flaky" : false,
+          "parameters" : [ "{'first_name': 'Мария', 'last_name': 'Сидорова', 'address': 'пр. Мира, д. 25, кв. 5', 'metro_station': 'Бульвар Рокоссовского', 'phone': '+79997654321', 'rental_period': 'двое суток', 'color': 'grey', 'comment': 'Оставить у двери, не звонить в звонок'}" ]
+        }, {
+          "name" : "Полный процесс заказа через кнопку в середине страницы - Иван Петров",
+          "uid" : "ca7d2036d39751e5",
+          "parentUid" : "c0cb02f902d1fc879e0e0964acf71f96",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701658955,
+            "stop" : 1759701664171,
+            "duration" : 5216
+          },
+          "flaky" : false,
+          "parameters" : [ "{'first_name': 'Иван', 'last_name': 'Петров', 'address': 'ул. Ленина, д. 1, кв. 10', 'metro_station': 'Красносельская', 'phone': '+79991234567', 'rental_period': 'сутки', 'color': 'black', 'comment': 'Позвонить за час до доставки'}" ]
+        }, {
+          "name" : "Полный процесс заказа через кнопку в середине страницы - Мария Сидорова",
+          "uid" : "2b86a26dae065de5",
+          "parentUid" : "c0cb02f902d1fc879e0e0964acf71f96",
+          "status" : "passed",
+          "time" : {
+            "start" : 1759701671854,
+            "stop" : 1759701677660,
+            "duration" : 5806
+          },
+          "flaky" : false,
+          "parameters" : [ "{'first_name': 'Мария', 'last_name': 'Сидорова', 'address': 'пр. Мира, д. 25, кв. 5', 'metro_station': 'Бульвар Рокоссовского', 'phone': '+79997654321', 'rental_period': 'двое суток', 'color': 'grey', 'comment': 'Оставить у двери, не звонить в звонок'}" ]
+        } ],
+        "uid" : "c0cb02f902d1fc879e0e0964acf71f96"
+      } ],
+      "uid" : "ed75123a05acf271f16ab9aee6c3a791"
+    } ],
+    "uid" : "e387fa4bb326b54ea8c19c2822aba374"
+  } ]
+}
